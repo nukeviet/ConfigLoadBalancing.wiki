@@ -155,3 +155,4 @@ Tham khảo:
 1. https://mariadb.com/kb/en/mariadb/mariadb-galera-cluster-known-limitations/
 1. http://kipalog.com/posts/Cau-hinh-Galera-server-cho-MariaDB
 1. http://kipalog.com/posts/Cau-hinh-bat-buoc-de-chay-Maria-Galera-cluster
+1. https://project.altservice.com/issues/699

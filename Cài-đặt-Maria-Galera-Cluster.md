@@ -151,6 +151,7 @@ mysql -u root -popencps2016 -e "show status like 'wsrep_last_%'"
 Nếu note đã hoạt động 
 Tham khảo:
 
+1. https://mariadb.com/kb/en/mariadb/getting-started-with-mariadb-galera-cluster/
 1. https://mariadb.com/kb/en/mariadb/mariadb-galera-cluster-known-limitations/
 1. http://kipalog.com/posts/Cau-hinh-Galera-server-cho-MariaDB
 1. http://kipalog.com/posts/Cau-hinh-bat-buoc-de-chay-Maria-Galera-cluster

@@ -89,7 +89,9 @@ Cấu hình /etc/my.cnf.d/server.cnf, tìm đến mục [galera] và thêm thôn
 [galera]
 wsrep_on=ON
 wsrep_provider='/usr/lib64/galera/libgalera_smm.so'
-wsrep_cluster_address='gcomm://192.168.56.22,192.168.56.23' # IP of other node
+wsrep_provider_options='pc.bootstrap=true' # On one of the nodes
+#wsrep_cluster_address='gcomm://192.168.56.22,192.168.56.23' # IP of other node
+wsrep_cluster_address='gcomm://' # IP of other node
 binlog_format=row
 default_storage_engine=InnoDB
 innodb_autoinc_lock_mode=2
